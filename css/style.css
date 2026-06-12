@@ -134,7 +134,8 @@ main {
 }
 
 .language-text {
-  font-weight: 600;
+  font-weight: 700;
+  letter-spacing: 0.02em;
 }
 
 /* Hero */
@@ -606,7 +607,6 @@ main {
   border-color: rgba(73, 52, 38, 0.16);
 }
 
-.language-text {
-  font-weight: 700;
-  letter-spacing: 0.02em;
+.info-page .language-button {
+  background-color: white;
 }
